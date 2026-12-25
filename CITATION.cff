@@ -8,7 +8,7 @@ authors:
     affiliation: Delhi Technological University
   - family-names: Rahul
     affiliation: Delhi Technological University
-version: 1.0.0
+version: 1.0.1
 license: MIT
 abstract: "Research code, aggregate results, and reproducibility evidence accompanying the manuscript Beyond Text and Metadata: Incremental Predictive Value and Error Asymmetry of Visual Features in Online Classified Advertisements."
 repository-code: "https://github.com/Shivamchauhan29/avito-multimodal-research"
