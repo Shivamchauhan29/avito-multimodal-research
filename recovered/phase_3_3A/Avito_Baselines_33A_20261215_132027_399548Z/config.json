@@ -1,0 +1,47 @@
+{
+  "source": "Avito_Features_32_20261215_125513_238436Z.zip",
+  "revisions": {
+    "image": "3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268",
+    "text": "e8f8c211226b894fcb81acc59f3b34ba3efd5f42"
+  },
+  "version": 1,
+  "categorical": [
+    "region",
+    "city",
+    "parent_category_name",
+    "category_name",
+    "param_1",
+    "param_2",
+    "param_3",
+    "user_type"
+  ],
+  "numerical": [
+    "price",
+    "item_seq_number"
+  ],
+  "train": 196984,
+  "validation": 39435,
+  "ridge": {
+    "alpha": 10.0,
+    "solver": "lsqr",
+    "tol": 1e-05,
+    "max_iter": 500
+  },
+  "cat": {
+    "iterations": 500,
+    "depth": 7,
+    "learning_rate": 0.08,
+    "loss_function": "RMSE",
+    "random_seed": 42,
+    "thread_count": 2,
+    "allow_writing_files": false,
+    "verbose": 100
+  },
+  "versions": {
+    "numpy": "2.4.6",
+    "sklearn": "1.6.1",
+    "scipy": "1.16.3",
+    "pandas": "2.2.3"
+  },
+  "catboost_version": "1.2.10"
+}

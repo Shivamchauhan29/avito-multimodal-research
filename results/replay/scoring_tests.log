@@ -1,0 +1,2 @@
+PASS: original frozen scoring function; 4 subgroup masks, RMSE, MAE, R², clustered intervals, 3 guard checks (synthetic).
+PASS: Phase 3.7 archived five-seed gain, mean, SD and wins.

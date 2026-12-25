@@ -1,0 +1,80 @@
+[
+  {
+    "file": "cell_15_phase_3_7_model.py",
+    "cell": 15,
+    "sha256": "f1526bda0bce4fcc3cacc93a5f4ca14fde6aa3445ea3cef1b1e772ac1fb6fc23",
+    "source": "exact original notebook code cell; verified against mounted Drive file"
+  },
+  {
+    "file": "cell_16_phase_3_7_summary.py",
+    "cell": 16,
+    "sha256": "57f5f2838e4e71e54a17ea4757e1683fbfe279805d5c5736935ea3884b01f3e7",
+    "source": "exact original notebook code cell; verified against mounted Drive file"
+  },
+  {
+    "file": "cell_17_phase_3_8_model.py",
+    "cell": 17,
+    "sha256": "a32564b6e35e89917e3960c60e127bf360bc5fd0ea35f49bfbc4e4cfbb0f3c9e",
+    "source": "exact original notebook code cell; verified against mounted Drive file"
+  },
+  {
+    "file": "cell_18_phase_3_8_metrics.py",
+    "cell": 18,
+    "sha256": "63d67edc6d50e327f6b6a629386a6a2f8aef6dedb2a9be26711c7429589c5f3e",
+    "source": "exact original notebook code cell; verified against mounted Drive file"
+  },
+  {
+    "file": "cell_19_phase_3_9.py",
+    "cell": 19,
+    "sha256": "f93406998873679615156a1137b7f288ab6234d73bd3e2d65c7e83a06f908654",
+    "source": "exact original notebook code cell; verified against mounted Drive file"
+  },
+  {
+    "file": "cell_20_phase_3_10.py",
+    "cell": 20,
+    "sha256": "8ec379a7c0f152e9cbfa87f09816d061fcb3513d709fb3ffed4fe1b5c6581ac4",
+    "source": "exact original notebook code cell; verified against mounted Drive file"
+  },
+  {
+    "file": "cell_21_phase_3_11.py",
+    "cell": 21,
+    "sha256": "529e74aaf77eff937c36f2e2c07a36f1abd2357e8dc0e41d18d96ec35b980787",
+    "source": "exact original notebook code cell; verified against mounted Drive file"
+  },
+  {
+    "file": "cell_22_phase_3_12.py",
+    "cell": 22,
+    "sha256": "68e31834cd000e3097384807dee05da5a53b74ea9f244ccc1d5273b8fae047c0",
+    "source": "exact original notebook code cell; verified against mounted Drive file"
+  },
+  {
+    "file": "cell_23_phase_3_13.py",
+    "cell": 23,
+    "sha256": "744a145e76fd3a8a0ab8d71f52791d0fb90b3ce8e425875de11f6e97a0b1edc4",
+    "source": "exact original notebook code cell; verified against mounted Drive file"
+  },
+  {
+    "file": "cell_24_phase_3_14.py",
+    "cell": 24,
+    "sha256": "fe12eb7b7814caf6cde09d29ed7f1e1467052260ae3afc0c8badf99edb4be8e7",
+    "source": "exact original notebook code cell; verified against mounted Drive file"
+  },
+  {
+    "file": "cell_32_phase_3_17_setup.py",
+    "cell": 32,
+    "sha256": "874b9bfe005a8ca6521ded56545ac9ca749169662b5b10b5f17d5cd2928b26dc",
+    "source": "exact original notebook code cell; verified against mounted Drive file"
+  },
+  {
+    "file": "cell_33_phase_3_17_temporal.py",
+    "cell": 33,
+    "sha256": "30ef9062b01c1de2ee744e703bbfe8f05faaf1061345ce8486e39a688b3eb33b",
+    "source": "exact original notebook code cell; verified against mounted Drive file"
+  },
+  {
+    "file": "cell_34_phase_3_17_swaps.py",
+    "cell": 34,
+    "sha256": "a111a652eef6cfb4b9a1440f0efbcf76fa2c05c676463ed97621872a5dd9c4ca",
+    "source": "exact original notebook code cell; verified against mounted Drive file"
+  }
+]

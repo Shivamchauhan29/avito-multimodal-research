@@ -1,0 +1,9 @@
+full.parquet: OK
+orig.csv: OK
+f0.zip: OK
+f1.zip: OK
+f2.zip: OK
+text.csv: OK
+text.onnx: OK
+tokenizer.json: OK
+clip.onnx: OK

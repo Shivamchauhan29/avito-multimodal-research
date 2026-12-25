@@ -1,0 +1,1 @@
+Validation only. Five-seed ensemble comparisons: clip vs no_clip; context vs fixed. MSE contributions add across outcome strata. Positive AUC and AP rank y>0; Spearman is within positive targets. Controls use individual seeds. Seller-cluster pointwise delta intervals, fixed predictions. Strata are retrospective, unavailable at inference.

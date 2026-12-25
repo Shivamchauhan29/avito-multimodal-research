@@ -1,0 +1,52 @@
+{
+  "ensemble": {
+    "weight": 0.6925683906041031,
+    "coef": [
+      0.29305859645516014,
+      0.7010026979459884
+    ],
+    "intercept": 0.004274067761282002,
+    "params": {
+      "n_estimators": 120,
+      "num_leaves": 8,
+      "min_child_samples": 400,
+      "learning_rate": 0.04,
+      "random_state": 42,
+      "n_jobs": 2,
+      "verbosity": -1
+    }
+  },
+  "groups": {
+    "words": [
+      "words"
+    ],
+    "category": [
+      "category"
+    ],
+    "price": [
+      "price"
+    ],
+    "quality": [
+      "area",
+      "bright",
+      "contrast",
+      "edge"
+    ]
+  },
+  "core": [
+    "p",
+    "q",
+    "gap",
+    "disagree",
+    "sd_p",
+    "sd_q"
+  ],
+  "seeds": [
+    42,
+    17,
+    73,
+    101,
+    202
+  ],
+  "notes": "Residual stack only. Positive means RMSE reduction. Exact group Shapley over four context blocks. Seller cluster pointwise 95% delta intervals conditional on trained predictions. Exploratory validation only."
+}

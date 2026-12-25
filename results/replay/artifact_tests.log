@@ -1,0 +1,8 @@
+Recovered source member hashes: 61 passed
+Frozen lock source hashes: 8 passed locally; original 10/10 verified in Drive
+Primary holdout RMSE: 0.22731422441192523 -> 0.2242419681615616
+Holdout, temporal, swap and external aggregate arithmetic: passed
+Python and notebook cell syntax: passed
+Original source hashes: 35 notebook cells, 13 exact individual scripts passed
+Avito replay evidence: 10 fresh MLP refits and secondary stack passed
+Joongna evidence: both pilot CSVs and separate text-only baseline byte-identical; source hashes passed

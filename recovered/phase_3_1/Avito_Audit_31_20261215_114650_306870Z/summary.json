@@ -1,0 +1,52 @@
+{
+  "listings": 1503424,
+  "no_image_id": 112588,
+  "missing_from_zip": 1112668,
+  "archive_entries": 278168,
+  "archive_status": {
+    "ok": 278166,
+    "UnidentifiedImageError": 2
+  },
+  "matched": {
+    "train": 196986,
+    "test": 41747,
+    "validation": 39435
+  },
+  "matches_pilot_counts": true,
+  "readable": {
+    "train": 196984,
+    "test": 41747,
+    "validation": 39435
+  },
+  "skipped_large_buckets": [
+    114,
+    184,
+    195,
+    137
+  ],
+  "flags_by_split": {
+    "test": {
+      "seller_seen_train": 7066,
+      "exact_earlier": 43,
+      "same_hash_earlier": 168,
+      "possible_repeat_earlier": 409
+    },
+    "train": {
+      "seller_seen_train": 0,
+      "exact_earlier": 0,
+      "same_hash_earlier": 0,
+      "possible_repeat_earlier": 0
+    },
+    "validation": {
+      "seller_seen_train": 5412,
+      "exact_earlier": 22,
+      "same_hash_earlier": 93,
+      "possible_repeat_earlier": 287
+    }
+  },
+  "missing_seller": 0,
+  "duplicate_file_copies": 405,
+  "checkpoint_key": "df41cc5ea93221f1",
+  "similarity": "dHash distance <=3, approximate, includes identical hashes",
+  "target_read": false
+}

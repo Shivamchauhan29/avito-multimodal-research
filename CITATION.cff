@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite this version of the research artifact."
+title: "Avito Multimodal Research"
+type: software
+authors:
+  - given-names: Shivam
+    family-names: Chauhan
+    affiliation: Delhi Technological University
+  - family-names: Rahul
+    affiliation: Delhi Technological University
+version: 1.0.0
+license: MIT
+abstract: "Research code, aggregate results, and reproducibility evidence accompanying the manuscript Beyond Text and Metadata: Incremental Predictive Value and Error Asymmetry of Visual Features in Online Classified Advertisements."
+repository-code: "https://github.com/Shivamchauhan29/avito-multimodal-research"
+date-released: 2026-12-26

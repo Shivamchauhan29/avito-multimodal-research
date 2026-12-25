@@ -1,0 +1,74 @@
+{
+  "sha256": {
+    "private/predictions.csv": "82ee1d65254118ab9f43b75e5fb1e05f5ab773134fd9b3cfc10575f97ede4c73",
+    "private/test_ids.csv": "6590ddda89efcf6e968e575e594bce5006b262897f058a65312b81570443bb78",
+    "protocol_scoring.py": "6886cecefc0b9e1aee4f16970d475d0583a6b255eee3a021f6e9ee5f12412531",
+    "prep316.py": "a2eb199f7b9872d41a800e7e762255a94c15f59fc7b75e565545dfaac7986cfd",
+    "stage316a.py": "fb941ae903384820792863cb3b15daf64887160cdabc34797bf89cb212a48b74",
+    "features316.py": "2293dcf8588da0438ed81e4e4233d27c18e8d860d3cdfe87014263822a3c8db9",
+    "stack316.py": "0d37a2a1a5649be42f287b3636953ddf350c0b5077fb0c3d5883900108ab9cc0",
+    "lock316.py": "071cfa6086b828883bdba982e5119ee75d0f1d3b5f558a2387114591680c53b3",
+    "score316.py": "ff545af3bc819cd50b8fef5c66b92b9b530373214178a45103bb506883a76a33",
+    "freeze315.py": "6886cecefc0b9e1aee4f16970d475d0583a6b255eee3a021f6e9ee5f12412531"
+  },
+  "weights": {
+    "101_MTP.pt": "5cccea1fcead88caf64350e08d44cff26f60b62c50dc4bf05b579c931349c722",
+    "101_MTPI.pt": "c7647a1338acd26b09ca11c376803cc1927e1a0786cb7729fe7951697cb5100d",
+    "17_MTP.pt": "645c30ee0fbe39b596fc50c2b0228059024ca0e45864046f774239bad84a72c4",
+    "17_MTPI.pt": "43297129b6d19f687d0344d044e177373e7581934eecc5ff01bb1176c0b4a5e5",
+    "202_MTP.pt": "6d2f4c26b44a39a78b0b07e3d0126a34929962ffeccaf7e7eda80faec32d601b",
+    "202_MTPI.pt": "dc75e42d5f100fb485c0c1239c16e173b39d3c6aefde30a98d835d336e9df5c3",
+    "42_MTP.pt": "8d9e1797a82923d5fc855fc61b3ee12994e73883b11065b495135fe7d302be07",
+    "42_MTPI.pt": "75d0476e15c0ae6bc0aa150a45691772453a0b3e27791d2572e66d239552a408",
+    "73_MTP.pt": "0bab87dd8e2dab88d2bf7fa7b93666fecaabce80844c4b5018b4452aa718597c",
+    "73_MTPI.pt": "91fb7c6cb9fdbb007fb574ec4c2e98c52c734b814dd67bb306b8bb6704d9e02b"
+  },
+  "validation_errors": {
+    "42_MTP": 0.0,
+    "42_MTPI": 0.0,
+    "17_MTP": 0.0,
+    "17_MTPI": 0.0,
+    "73_MTP": 0.0,
+    "73_MTPI": 0.0,
+    "101_MTP": 0.0,
+    "101_MTPI": 0.0,
+    "202_MTP": 0.0,
+    "202_MTPI": 0.0
+  },
+  "secondary": {
+    "weight": 0.6925683906041031,
+    "params": {
+      "n_estimators": 120,
+      "num_leaves": 8,
+      "min_child_samples": 400,
+      "learning_rate": 0.04,
+      "random_state": 42,
+      "n_jobs": 2,
+      "verbosity": -1
+    },
+    "max_error": 0.0
+  },
+  "protocol": {
+    "plan": "a6cad3ded82938dde84a9fcbb02d8cb8989c1382934e57f6062c3b8f52bbeb2d",
+    "source": "6886cecefc0b9e1aee4f16970d475d0583a6b255eee3a021f6e9ee5f12412531",
+    "test_ids": "6590ddda89efcf6e968e575e594bce5006b262897f058a65312b81570443bb78",
+    "inputs": [
+      "Avito_Features_32_20261215_125513_238436Z.zip",
+      "Avito_37_20261215_141342_122556Z.zip",
+      "Avito_38_20261215_154000_639092Z.zip"
+    ],
+    "test_scored": false
+  },
+  "rows": 41747,
+  "seeds": [
+    42,
+    17,
+    73,
+    101,
+    202
+  ],
+  "stamp": [
+    952929135,
+    1576467256000000000
+  ]
+}

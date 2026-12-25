@@ -1,0 +1,252 @@
+{
+  "original_notebook": "Avito_CPU_Baselines_33A.ipynb",
+  "original_sha256": "4cfe392a08b81794781ed656f319b7f2826018cddab10c92d42090e9bfc6b933",
+  "code_cell_count": 35,
+  "sources": [
+    {
+      "code_index": 0,
+      "sha256": "9ee49cf094a5c6c9873e4ae2bcf7ff16a01c4b1df8a7a9e3129e42cad9f54a6c",
+      "normalized_sha256": "9ee49cf094a5c6c9873e4ae2bcf7ff16a01c4b1df8a7a9e3129e42cad9f54a6c",
+      "length": 127,
+      "first_line": "from google.colab import drive"
+    },
+    {
+      "code_index": 1,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "normalized_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "length": 0,
+      "first_line": ""
+    },
+    {
+      "code_index": 2,
+      "sha256": "12371aad3108f64ec4d4e78e4cb660566ac8d1d41f7e5707b20f15371cae616f",
+      "normalized_sha256": "12371aad3108f64ec4d4e78e4cb660566ac8d1d41f7e5707b20f15371cae616f",
+      "length": 3072,
+      "first_line": "import pandas as pd,numpy as np,io,zipfile,json,hashlib,shutil,sys,subprocess,datetime,gc"
+    },
+    {
+      "code_index": 3,
+      "sha256": "d3ec94492fa6f83a61a7ccff10c12c3a73b2db421c0f6d09938691b6bfbc1c75",
+      "normalized_sha256": "d3ec94492fa6f83a61a7ccff10c12c3a73b2db421c0f6d09938691b6bfbc1c75",
+      "length": 2623,
+      "first_line": "nums=['price','item_seq_number']"
+    },
+    {
+      "code_index": 4,
+      "sha256": "fe04f6787f63ebaf8850976bffd894fd8a6961df9ac4d5a135ee72331b875d34",
+      "normalized_sha256": "fe04f6787f63ebaf8850976bffd894fd8a6961df9ac4d5a135ee72331b875d34",
+      "length": 402,
+      "first_line": "try:"
+    },
+    {
+      "code_index": 5,
+      "sha256": "895e7cbc26f5dc438ed92bc666a67fc63a3540ea4af427cbe1f1e4583259d15b",
+      "normalized_sha256": "895e7cbc26f5dc438ed92bc666a67fc63a3540ea4af427cbe1f1e4583259d15b",
+      "length": 156,
+      "first_line": "run('Ridge_MT',lambda:ridge(M,T))"
+    },
+    {
+      "code_index": 6,
+      "sha256": "424834d356ad7e1ccaf398a158e23f3226a7fdf6c43902d5f8767e94de00678b",
+      "normalized_sha256": "424834d356ad7e1ccaf398a158e23f3226a7fdf6c43902d5f8767e94de00678b",
+      "length": 1313,
+      "first_line": "assert len(scores)==6"
+    },
+    {
+      "code_index": 7,
+      "sha256": "ec20cfc8d3785f7b40f499f31bfd632b51f31328ab0d8d105da074caa51e3347",
+      "normalized_sha256": "219dbd8b088c11779a01c38009986355f7b25ea5244333fadda62a772a305dca",
+      "length": 2056,
+      "first_line": "# Phase 3.3B | Same chronological rows, independent model checkpoints"
+    },
+    {
+      "code_index": 8,
+      "sha256": "d733a886d0beb1c4cd034fba528ecf1e7ef57f2b14a70b6623e2cb978a1a42ac",
+      "normalized_sha256": "c14d17a947df459f75180e54c0cceb5ce742222446bbaa50c24cf1543aeac427",
+      "length": 2282,
+      "first_line": "# Matched MLP ablations. Same initialization, batches, epoch count and input width."
+    },
+    {
+      "code_index": 9,
+      "sha256": "397547cd907c4a04b31985e294676bf6510431ce18a1412578a6e4b686c39a27",
+      "normalized_sha256": "72cfcb229aa2d77a272afcd4d567860e17eb85f5d9270a7ef6c5f1b3f365762c",
+      "length": 2676,
+      "first_line": "# Validation only. Cluster bootstrap holds predictions fixed and resamples sellers."
+    },
+    {
+      "code_index": 10,
+      "sha256": "e803fd1f8cbbf82702ab77ce09cdad543b61a2f58e8b0e1b502c4f9ab7b82174",
+      "normalized_sha256": "e803fd1f8cbbf82702ab77ce09cdad543b61a2f58e8b0e1b502c4f9ab7b82174",
+      "length": 1027,
+      "first_line": "# Phase 3.5 | Reproduce the full model because 3.3B cached predictions only."
+    },
+    {
+      "code_index": 11,
+      "sha256": "4e228a9964bdfcb31c84ddf1b672f97bc82a8c77c63dcdfab6af3a4001b6ae9b",
+      "normalized_sha256": "6c45295c9f4b03b0aaeb728e1fb55e91e0372ac0942c13266fb4144707ec826a",
+      "length": 2285,
+      "first_line": "# Exploratory validation subgroups. Train thresholds, no target-based filtering."
+    },
+    {
+      "code_index": 12,
+      "sha256": "037e43d55851c0017c87257cf125465c293b4d45bedfbf0142a26b03bba7077a",
+      "normalized_sha256": "e9fb5abf7d2a416e4ba6dcc5ed48fba2c8722c6a72920dce3229a16346b32ba5",
+      "length": 2529,
+      "first_line": "# Repeated matched swaps, exchanging CLIP and quality together within the same proxy category."
+    },
+    {
+      "code_index": 13,
+      "sha256": "fd3e99b2286b364e10e41a3fb757c13a2bd830ce17ab78c2e3e025cfbfd8ba8c",
+      "normalized_sha256": "fd3e99b2286b364e10e41a3fb757c13a2bd830ce17ab78c2e3e025cfbfd8ba8c",
+      "length": 3450,
+      "first_line": "# Phase 3.6 | Learn routing from out-of-time training predictions only"
+    },
+    {
+      "code_index": 14,
+      "sha256": "05170e4e65fc149ac8d4f6d1cacca557d58e2c31b3ea00665855831b37354987",
+      "normalized_sha256": "bd0c847a6fd3bc45be092e3a0577b8e3bc39f7a47204d637cc1b3dc9c41fefeb",
+      "length": 3576,
+      "first_line": "# Fixed comparison and learned routing, exploratory validation only"
+    },
+    {
+      "code_index": 15,
+      "sha256": "f1526bda0bce4fcc3cacc93a5f4ca14fde6aa3445ea3cef1b1e772ac1fb6fc23",
+      "normalized_sha256": "cd866bb31e9d065bc1d24a72871ebabb3cb59aa187eb0c49d73f0279ca7e0d62",
+      "length": 3476,
+      "first_line": "# Phase 3.7 | Five paired initialization seeds, same validation sellers."
+    },
+    {
+      "code_index": 16,
+      "sha256": "57f5f2838e4e71e54a17ea4757e1683fbfe279805d5c5736935ea3884b01f3e7",
+      "normalized_sha256": "64ed87266872947c621ebaecea9f767f77fc003a8c257a2e2f6282594cc87adf",
+      "length": 1893,
+      "first_line": "# Uncertainty for the average per-seed improvement on the SAME validation sellers."
+    },
+    {
+      "code_index": 17,
+      "sha256": "a32564b6e35e89917e3960c60e127bf360bc5fd0ea35f49bfbc4e4cfbb0f3c9e",
+      "normalized_sha256": "a32564b6e35e89917e3960c60e127bf360bc5fd0ea35f49bfbc4e4cfbb0f3c9e",
+      "length": 2125,
+      "first_line": "# Phase 3.8 | Train-only stacked regression vs five-seed ensembles"
+    },
+    {
+      "code_index": 18,
+      "sha256": "63d67edc6d50e327f6b6a629386a6a2f8aef6dedb2a9be26711c7429589c5f3e",
+      "normalized_sha256": "63d67edc6d50e327f6b6a629386a6a2f8aef6dedb2a9be26711c7429589c5f3e",
+      "length": 2616,
+      "first_line": "# Seller-cluster intervals on the five-seed ensemble, validation only"
+    },
+    {
+      "code_index": 19,
+      "sha256": "f93406998873679615156a1137b7f288ab6234d73bd3e2d65c7e83a06f908654",
+      "normalized_sha256": "f93406998873679615156a1137b7f288ab6234d73bd3e2d65c7e83a06f908654",
+      "length": 3885,
+      "first_line": "# Phase 3.9 | All 16 context subsets. Same five-seed predictions and OOT fitting rows."
+    },
+    {
+      "code_index": 20,
+      "sha256": "8ec379a7c0f152e9cbfa87f09816d061fcb3513d709fb3ffed4fe1b5c6581ac4",
+      "normalized_sha256": "8ec379a7c0f152e9cbfa87f09816d061fcb3513d709fb3ffed4fe1b5c6581ac4",
+      "length": 3345,
+      "first_line": "# Phase 3.10 | Train-defined positive price quartiles, same category mix at both ends"
+    },
+    {
+      "code_index": 21,
+      "sha256": "529e74aaf77eff937c36f2e2c07a36f1abd2357e8dc0e41d18d96ec35b980787",
+      "normalized_sha256": "529e74aaf77eff937c36f2e2c07a36f1abd2357e8dc0e41d18d96ec35b980787",
+      "length": 3479,
+      "first_line": "# Phase 3.11 | Train-defined positive price quartiles, same category mix at both ends"
+    },
+    {
+      "code_index": 22,
+      "sha256": "68e31834cd000e3097384807dee05da5a53b74ea9f244ccc1d5273b8fae047c0",
+      "normalized_sha256": "68e31834cd000e3097384807dee05da5a53b74ea9f244ccc1d5273b8fae047c0",
+      "length": 2422,
+      "first_line": "# Validation audit only. No test labels."
+    },
+    {
+      "code_index": 23,
+      "sha256": "744a145e76fd3a8a0ab8d71f52791d0fb90b3ce8e425875de11f6e97a0b1edc4",
+      "normalized_sha256": "744a145e76fd3a8a0ab8d71f52791d0fb90b3ce8e425875de11f6e97a0b1edc4",
+      "length": 3066,
+      "first_line": "# Phase 3.13 | Outcome-stratified diagnostics, validation only"
+    },
+    {
+      "code_index": 24,
+      "sha256": "fe12eb7b7814caf6cde09d29ed7f1e1467052260ae3afc0c8badf99edb4be8e7",
+      "normalized_sha256": "fe12eb7b7814caf6cde09d29ed7f1e1467052260ae3afc0c8badf99edb4be8e7",
+      "length": 2300,
+      "first_line": "# Phase 3.14 | Soft hurdle model, same MTPI inputs as direct regression"
+    },
+    {
+      "code_index": 25,
+      "sha256": "5fcb1e58c41811c03efe7d105e9bb8cd95b4d45d3f75a7d1d684e60477dc8661",
+      "normalized_sha256": "5fcb1e58c41811c03efe7d105e9bb8cd95b4d45d3f75a7d1d684e60477dc8661",
+      "length": 3100,
+      "first_line": "# Validation only. Compare mean of paired products against mean of direct predictions."
+    },
+    {
+      "code_index": 26,
+      "sha256": "9144e37b86eb7caeb346196f7040829dd2d8e1d1efb8edd0399a582778030526",
+      "normalized_sha256": "9144e37b86eb7caeb346196f7040829dd2d8e1d1efb8edd0399a582778030526",
+      "length": 13216,
+      "first_line": "import json,hashlib,zipfile,io,datetime"
+    },
+    {
+      "code_index": 27,
+      "sha256": "fb941ae903384820792863cb3b15daf64887160cdabc34797bf89cb212a48b74",
+      "normalized_sha256": "fc820cd2a48a14f79a1b24e57da5a3fbafe7541a91d4cf6a51f7e61984c138d3",
+      "length": 2817,
+      "first_line": "# 3.16A | Refit frozen networks. Only validation predictions are checked here."
+    },
+    {
+      "code_index": 28,
+      "sha256": "2293dcf8588da0438ed81e4e4233d27c18e8d860d3cdfe87014263822a3c8db9",
+      "normalized_sha256": "95bf6c5fdcdd7786b9dad001913068f0db6c978f254955650f86a5250dfd5bac",
+      "length": 4659,
+      "first_line": "# 3.16B | Construct holdout inputs with training transformations only"
+    },
+    {
+      "code_index": 29,
+      "sha256": "0d37a2a1a5649be42f287b3636953ddf350c0b5077fb0c3d5883900108ab9cc0",
+      "normalized_sha256": "1816c5f760c867e188719b8283c369857d3db6a3037216d2cc6af3ce941fab8a",
+      "length": 3189,
+      "first_line": "# Secondary comparison. The calibration sample is strictly within the original training period."
+    },
+    {
+      "code_index": 30,
+      "sha256": "85b89da2144ae448e6dc15b88efb8994f226302d4739845dc141ee41490904b5",
+      "normalized_sha256": "2fca0252094fda906af83160ab576be88443b00541d337036580bc635f29dad0",
+      "length": 32324,
+      "first_line": "Fsources={'prep316.py': \"import shutil\\nfrom pathlib import Path\\nimport pandas as pd,numpy as np,torch,io,datetime,hashlib,json,zipfile,sys,subprocess\\nfrom torch import nn\\nfrom sklearn.preprocessing import StandardScaler\\nimport lightgbm as lgb\\nroot=Path('/content/drive/MyDrive/avito')\\nstage=root/'ad-creative'/'phase_3_16'\\nstage.mkdir(exist_ok=True,parents=True)\\nsource=stage.parent/'phase_3_2'/'Avito_Features_32_20261215_125513_238436Z.zip'\\nlocal=Path('/content')/source.name\\nif not local.exists() or local.stat().st_size!=source.stat().st_size: shutil.copyfile(source,local)\\nsha=lambda x:hashlib.sha256(x).hexdigest()\\nwith zipfile.ZipFile(local) as z:\\n    meta=json.loads(z.read('metadata.json'))\\n    idx=pd.read_csv(z.open('private/index.csv'),dtype=str,keep_default_na=False)\\n    allids=idx.item_id.to_numpy(dtype=str)\\n    assert sha(allids.tobytes())==meta['ids_sha256'] and idx.item_id.is_unique\\n    assert idx.split.value_counts().to_dict()=={'train':196984,'validation':39435,'test':41747}\\n    keep=idx.split.isin(['train','validation']).to_numpy()\\n    dev=idx.loc[keep].reset_index(drop=True)\\n    step=meta['chunk']\\n    def read_block(k,width):\\n        out=np.empty((len(dev),width),np.float32)\\n        q=np.empty((len(dev),5),np.float32) if k=='image' else None\\n        j=0\\n        for i in range(0,len(idx),step):\\n            mask=keep[i:i+step]\\n            n=int(mask.sum())\\n            with np.load(io.BytesIO(z.read(f'private/{k}_{i:07d}.npz')),allow_pickle=False) as f:\\n                assert np.array_equal(f['item_id'],allids[i:i+step])\\n                out[j:j+n]=f['features'][mask]\\n                if q is not None:q[j:j+n]=f['quality'][mask]\\n            j+=n\\n        assert j==len(dev) and np.isfinite(out).all()\\n        assert np.allclose(np.linalg.norm(out,axis=1),1,atol=.002)\\n        return out,q\\n    T,_=read_block('text',384)\\n    I,Q=read_block('image',512)\\ndel idx,allids,keep\\ncsv=root/'train.csv'\\ndef stamp(p):return [p.stat().st_size,p.stat().st_mtime_ns]\\nassert sha(str([stamp(root/'train_jpg.zip'),stamp(csv),5000,'v1']).encode())[:16]==meta['key']\\ncats=['region','city','parent_category_name','category_name','param_1','param_2','param_3','user_type']\\ncols=['item_id','image','activation_date','price','item_seq_number','image_top_1','deal_probability']+cats\\nparts=[]\\nwanted=set(dev.item_id)\\nfor block in pd.read_csv(csv,usecols=cols,dtype=str,chunksize=60000):\\n    parts.append(block.loc[block.item_id.isin(wanted)].copy())\\ndf=pd.concat(parts).set_index('item_id',verify_integrity=True).loc[dev.item_id].reset_index()\\ndel block,parts,wanted\\nassert np.array_equal(df.image,dev.image) and np.array_equal(df.activation_date,dev.activation_date)\\ntr=dev.split.eq('train').to_numpy()\\nva=~tr\\nassert df.activation_date[tr].max()<'2017-03-25' and df.activation_date[va].between('2017-03-25','2017-03-26').all()\\ny=df.pop('deal_probability').astype(float).to_numpy()\\nassert np.isfinite(y).all() and y.min()>=0 and y.max()<=1\\nnums=['price','item_seq_number']\\nX=df[cats].fillna('__missing__').copy()\\nfor c in nums:\\n    x=pd.to_numeric(df[c],errors='coerce')\\n    X[c+'_missing']=x.isna().astype('int8')\\n    X[c]=np.log1p(x.fillna(x[tr].median()).clip(lower=0))\\ndef scale(a):return StandardScaler().fit(a[tr]).transform(a).astype('float32')\\nquality=scale(Q)\\nBcfg=dict(source=source.name,versions=[torch.__version__,lgb.__version__],version=1,seed=42,epochs=8,batch=1024,lr=.001,dropout=.25,\\n          LGBM=dict(n_estimators=500,learning_rate=.05,num_leaves=31,min_child_samples=50,n_jobs=2,random_state=42,verbosity=-1),\\n          train=int(tr.sum()),validation=int(va.sum()),cats=cats,features='M=train categories, log price and sequence with flags; T=MiniLM; I=CLIP; P=top image category and five quality features')\\ntorch.set_num_threads(2)\\ndef Bprepare():\\n    indices=[]\\n    sizes=[]\\n    for c in cats+['image_top_1']:\\n        x=df[c].fillna('__missing__')\\n        levels=pd.Index(pd.unique(x[tr]))\\n        indices.append(levels.get_indexer(x)+1)\\n        sizes.append(len(levels)+1)\\n    numeric=scale(X.drop(columns=cats).to_numpy())\\n    return (torch.tensor(np.stack(indices,1),dtype=torch.long),sizes,\\n            torch.from_numpy(numeric),torch.from_numpy(T),torch.from_numpy(I),torch.from_numpy(quality))\\nBC,Bsizes,BN,BT,BI,BQ=Bprepare()\\nBy=torch.tensor(y,dtype=torch.float32)\\nBtrain=torch.from_numpy(np.flatnonzero(tr))\\nBval=torch.from_numpy(np.flatnonzero(va))\\nclass BNet(nn.Module):\\n    def __init__(self,arm):\\n        super().__init__()\\n        self.arm=arm\\n        self.emb=nn.ModuleList([nn.Embedding(n,8,padding_idx=0) for n in Bsizes])\\n        self.head=nn.Sequential(nn.Linear(8*len(Bsizes)+BN.shape[1]+384+512+5,128),nn.ReLU(),\\n            nn.Dropout(Bcfg['dropout']),nn.Linear(128,64),nn.ReLU(),nn.Linear(64,1),nn.Sigmoid())\\n    def forward(self,j):\\n        c=BC[j]\\n        vec=[e(c[:,k]) if ('M' if k<len(cats) else 'P') in self.arm else BN.new_zeros((len(j),8)) for k,e in enumerate(self.emb)]\\n        for key,x,factor in [('M',BN,1),('T',BT,384**.5),('I',BI,512**.5),('P',BQ,1)]:\\n            vec.append(x[j]*factor if key in self.arm else BN.new_zeros((len(j),x.shape[1])))\\n        return self.head(torch.cat(vec,1)).flatten()\\n\", 'stage316a.py': \"# 3.16A | Refit frozen networks. Only validation predictions are checked here.\\nimport inspect,hashlib,json,zipfile,io,datetime\\nfrom pathlib import Path\\nFbase=Path('/content/drive/MyDrive/avito/ad-creative')\\nFout=Fbase/'phase_3_16'\\nFout.mkdir(parents=True,exist_ok=True)\\nFfinal=Fout/'Avito_Final_316.zip'\\nassert not Ffinal.exists()\\nFseal=Fbase/'phase_3_15'/'Avito_315_20261215_164412_221918Z.zip'\\nFhash=lambda b:hashlib.sha256(b).hexdigest()\\nwith zipfile.ZipFile(Fseal) as z:\\n    Fman=json.loads(z.read('manifest.json'))\\n    Fids=z.read('private/test_ids.csv')\\n    Fcode=z.read('scoring.py')\\n    assert Fhash(Fids)==Fman['test_ids'] and Fhash(Fcode)==Fman['source']\\n    assert Fhash(z.read('protocol.txt'))==Fman['plan']=='a6cad3ded82938dde84a9fcbb02d8cb8989c1382934e57f6062c3b8f52bbeb2d'\\nFseeds=[42,17,73,101,202]\\nassert torch.equal(Btrain,torch.from_numpy(np.flatnonzero(tr))) and torch.equal(Bval,torch.from_numpy(np.flatnonzero(va)))\\nassert len(Btrain)==196984 and len(Bval)==39435 and np.allclose(By.numpy(),y)\\nassert Bcfg['epochs']==8 and Bcfg['batch']==1024 and Bcfg['lr']==.001 and Bcfg['dropout']==.25\\ntorch.set_num_threads(2)\\nFcp=Fout/'checkpoints'\\nFcp.mkdir(exist_ok=True)\\ndef Freplay(seed,arm,reference):\\n    dest=Fcp/f'{seed}_{arm}.pt'\\n    torch.manual_seed(seed)\\n    rng=torch.Generator().manual_seed(seed)\\n    net=BNet(arm)\\n    if dest.exists():\\n        net.load_state_dict(torch.load(dest,map_location='cpu',weights_only=True))\\n    else:\\n        opt=torch.optim.AdamW(net.parameters(),lr=Bcfg['lr'],weight_decay=.01)\\n        for epoch in range(Bcfg['epochs']):\\n            net.train()\\n            for j in Btrain[torch.randperm(len(Btrain),generator=rng)].split(Bcfg['batch']):\\n                opt.zero_grad(set_to_none=True)\\n                loss=(net(j)-By[j]).square().mean()\\n                loss.backward()\\n                opt.step()\\n            if epoch==3:print(seed,arm,'halfway',flush=True)\\n    net.eval()\\n    with torch.inference_mode():pr=torch.cat([net(j) for j in Bval.split(1024)]).numpy()\\n    diff=float(np.max(np.abs(pr-reference)))\\n    print(seed,arm,'max validation difference',diff,flush=True)\\n    assert diff<1e-6 and np.isfinite(pr).all()\\n    if not dest.exists():\\n        tmp=dest.with_suffix('.tmp')\\n        torch.save(net.state_dict(),tmp)\\n        tmp.replace(dest)\\n    return diff\\nFdiff={}\\nwith zipfile.ZipFile(Fbase/'phase_3_7'/Fman['inputs'][1]) as z:\\n    for seed in Fseeds:\\n        ref=pd.read_csv(z.open(f'private/seed_{seed}.csv'),dtype={'item_id':str},float_precision='round_trip')\\n        assert np.array_equal(ref.item_id,df.item_id[va]) and np.allclose(ref.target,y[va],rtol=0,atol=1e-12)\\n        for arm,k in [('MTP','no_CLIP'),('MTPI','always')]:\\n            Fdiff[f'{seed}_{arm}']=Freplay(seed,arm,ref[k].to_numpy())\\nprint('All ten validation predictions verified')\\n\", 'features316.py': \"# 3.16B | Construct holdout inputs with training transformations only\\ndef Ffeatures():\\n    import shutil\\n    local=Path('/content')/Fman['inputs'][0]\\n    if not local.exists():shutil.copyfile(Fbase/'phase_3_2'/local.name,local)\\n    with zipfile.ZipFile(local) as z:\\n        idx=pd.read_csv(z.open('private/index.csv'),dtype=str,keep_default_na=False)\\n        metadata=json.loads(z.read('metadata.json'))\\n        ids=idx.item_id.to_numpy(dtype=str)\\n        assert Fhash(ids.tobytes())==metadata['ids_sha256'] and idx.item_id.is_unique\\n        keep=idx.split.eq('test').to_numpy()\\n        test=idx.loc[keep].reset_index(drop=True)\\n        assert len(test)==41747 and test.item_id.to_csv(index=False).encode()==Fids\\n        assert np.array_equal(idx.item_id[~keep],df.item_id)\\n        vectors=[]\\n        for k,width in [('text',384),('image',512)]:\\n            v=np.empty((len(test),width),np.float32)\\n            q=np.empty((len(test),5),np.float32)\\n            start=0\\n            for i in range(0,len(idx),metadata['chunk']):\\n                mask=keep[i:i+metadata['chunk']]\\n                end=start+int(mask.sum())\\n                with np.load(io.BytesIO(z.read(f'private/{k}_{i:07d}.npz')),allow_pickle=False) as arr:\\n                    assert np.array_equal(arr['item_id'],ids[i:i+len(mask)])\\n                    v[start:end]=arr['features'][mask]\\n                    if k=='image':q[start:end]=arr['quality'][mask]\\n                start=end\\n            assert start==len(test) and np.allclose(np.linalg.norm(v,axis=1),1,atol=.002)\\n            vectors.append(torch.from_numpy(v))\\n    assert np.isfinite(q).all()\\n    fields=['item_id','user_id','image','activation_date','description','price','item_seq_number','image_top_1']+cats\\n    chunks=[]\\n    for part in pd.read_csv(Fbase.parent/'train.csv',usecols=fields,dtype=str,chunksize=50000):\\n        part['words']=part.pop('description').fillna('').str.split().str.len()\\n        chunks.append(part.loc[part.item_id.isin(test.item_id)].copy())\\n    # Read development word counts separately only if absent in the session.\\n    data=pd.concat(chunks).set_index('item_id',verify_integrity=True).loc[test.item_id].reset_index()\\n    assert data.user_id.notna().all() and np.array_equal(data.image,test.image) and np.array_equal(data.activation_date,test.activation_date)\\n    test['user_id']=data.user_id\\n    flags=['seller_seen_train','possible_repeat_earlier','exact_earlier']\\n    assert test[flags].isin(['True','False']).all().all()\\n    indices=[]\\n    for col in cats+['image_top_1']:\\n        levels=pd.Index(pd.unique(df[col].fillna('__missing__')[tr]))\\n        indices.append(levels.get_indexer(data[col].fillna('__missing__'))+1)\\n    raw=[];new=[]\\n    for k in ['price','item_seq_number']:\\n        x=pd.to_numeric(df[k],errors='coerce')\\n        t=pd.to_numeric(data[k],errors='coerce')\\n        median=x[tr].median()\\n        raw.extend([x.isna().astype('int8'),np.log1p(x.fillna(median).clip(lower=0))])\\n        new.extend([t.isna().astype('int8'),np.log1p(t.fillna(median).clip(lower=0))])\\n    scaleN=StandardScaler().fit(np.column_stack(raw)[tr])\\n    assert np.allclose(scaleN.transform(np.column_stack(raw)),BN.numpy(),atol=1e-5)\\n    numeric=scaleN.transform(np.column_stack(new)).astype('float32')\\n    qnorm=StandardScaler().fit(Q[tr]).transform(q).astype('float32')\\n    features=(torch.tensor(np.stack(indices,1),dtype=torch.long),torch.from_numpy(numeric),*vectors,torch.from_numpy(qnorm))\\n    assert all(torch.isfinite(t).all() for t in features)\\n    return test[['item_id','user_id']+flags].copy(),features,data,q\\nFtest,Ffeatureset,Fdata,Fq=Ffeatures()\\ndef Finfer():\\n    import copy,types\\n    # Give the unchanged forward method a separate input namespace.\\n    env=dict(BNet.forward.__globals__)\\n    env.update(dict(zip(['BC','BN','BT','BI','BQ'],Ffeatureset)))\\n    forward=types.FunctionType(BNet.forward.__code__,env)\\n    result={}\\n    for arm in ['MTP','MTPI']:\\n        preds=[]\\n        for seed in Fseeds:\\n            net=BNet(arm)\\n            net.load_state_dict(torch.load(Fcp/f'{seed}_{arm}.pt',map_location='cpu',weights_only=True))\\n            net.eval()\\n            j=torch.arange(len(Ftest))\\n            with torch.inference_mode():\\n                pred=torch.cat([forward(net,x) for x in j.split(1024)]).numpy().astype(float)\\n            assert np.isfinite(pred).all() and np.all((pred>=0)&(pred<=1))\\n            preds.append(pred)\\n        result[arm]=np.column_stack(preds)\\n    return result\\nassert len(Fdiff)==10 and max(Fdiff.values())<1e-6\\nFoutputs=Finfer()\\nFtest['no_clip']=Foutputs['MTP'].mean(1)\\nFtest['clip']=Foutputs['MTPI'].mean(1)\\nprint('Primary predictions ready',len(Ftest))\\n\", 'stack316.py': \"# Secondary comparison. The calibration sample is strictly within the original training period.\\nimport lightgbm as lgb\\ndef Fstack():\\n    late=tr&(df.activation_date>='2017-03-22').to_numpy()\\n    early=tr&~late\\n    def cached(seed,arm):\\n        key=Fhash(str([Bcfg,seed,True,arm,'v1']).encode())[:20]\\n        with np.load(Fbase/'phase_3_7'/'checkpoints'/(key+'.npz'),allow_pickle=False) as f:\\n            assert np.array_equal(f['ids'],df.item_id[late].to_numpy(dtype=str))\\n            return f['pred'].astype(float)\\n    A,B=[np.column_stack([cached(k,arm) for k in Fseeds]) for arm in ['MTP','MTPI']]\\n    with zipfile.ZipFile(Fbase/'phase_3_7'/Fman['inputs'][1]) as z:\\n        preds=[pd.read_csv(z.open(f'private/seed_{k}.csv'),float_precision='round_trip') for k in Fseeds]\\n    U,V=[np.column_stack([t[k].to_numpy() for t in preds]) for k in ['no_CLIP','always']]\\n    with zipfile.ZipFile(Fbase/'phase_3_8'/Fman['inputs'][2]) as z:\\n        ref=pd.read_csv(z.open('private/validation.csv'),dtype={'item_id':str},float_precision='round_trip')\\n        assert np.array_equal(ref.item_id,df.item_id[va])\\n    a,b=A.mean(1),B.mean(1)\\n    d=b-a\\n    w=np.clip(d@(y[late]-a)/(d@d),0,1)\\n    need=set(df.item_id)\\n    def words():\\n        for c in pd.read_csv(Fbase.parent/'train.csv',usecols=['item_id','description'],dtype=str,chunksize=50000):\\n            c=c.loc[c.item_id.isin(need)]\\n            yield c.set_index('item_id').description.fillna('').str.split().str.len()\\n    lengths=pd.concat(words()).loc[df.item_id].to_numpy()\\n    levels=pd.Index(pd.unique(df.category_name.fillna('__missing__')[early]))\\n    price=pd.to_numeric(df.price,errors='coerce')\\n    median=price[early].median()\\n    price_scale=StandardScaler().fit(np.log1p(price[early].fillna(median).clip(lower=0)).to_numpy()[:,None])\\n    def features(x,z,frame,q,wc):\\n        p,h=x.mean(1),z.mean(1)\\n        cat=levels.get_indexer(frame.category_name.fillna('__missing__'))+1\\n        pr=np.log1p(pd.to_numeric(frame.price,errors='coerce').fillna(median).clip(lower=0))\\n        scaled=price_scale.transform(pr.to_numpy()[:,None]).flatten().astype('float32')\\n        return pd.DataFrame(dict(p=p,q=h,gap=h-p,disagree=abs(h-p),sd_p=x.std(1),sd_q=z.std(1),words=wc,category=cat,price=scaled,area=q[:,0]+q[:,1],bright=q[:,2],contrast=q[:,3],edge=q[:,4]))\\n    train=features(A,B,df[late],Q[late],lengths[late])\\n    valid=features(U,V,df[va],Q[va],lengths[va])\\n    hold=features(Foutputs['MTP'],Foutputs['MTPI'],Fdata,Fq,Fdata.words.to_numpy())\\n    opts=dict(n_estimators=120,num_leaves=8,min_child_samples=400,learning_rate=.04,random_state=42,n_jobs=2,verbosity=-1)\\n    model=lgb.LGBMRegressor(**opts).fit(train,y[late]-(a+w*d),categorical_feature=['category'])\\n    def estimate(x):\\n        fixed=x.p.to_numpy()+w*x.gap.to_numpy()\\n        return np.column_stack([fixed,(fixed+model.predict(x)).clip(0,1)])\\n    diff=np.max(abs(estimate(valid)-ref[['fixed','context']].to_numpy()))\\n    print('Stack validation max difference',diff)\\n    assert diff<1e-6\\n    return estimate(hold),dict(weight=float(w),params=opts,max_error=float(diff))\\nFsecondary,Fdetails=Fstack()\\nFtest[['fixed','context']]=Fsecondary\\nprint('Secondary predictions ready')\\n\", 'lock316.py': \"# Seal predictions and scoring implementation before accessing any holdout labels.\\nFlock=Fout/'Avito_316_locked.zip'\\ndef Fseal_predictions():\\n    assert not Ffinal.exists()\\n    assert len(Ftest)==41747 and Ftest.item_id.is_unique and Ftest.item_id.to_csv(index=False).encode()==Fids\\n    assert len(Fdiff)==10 and max(Fdiff.values())<1e-6\\n    assert Fdetails['max_error']<1e-6\\n    assert np.isfinite(Ftest[['no_clip','clip','fixed','context']].to_numpy()).all()\\n    assert Ftest[['no_clip','clip','fixed','context']].apply(lambda c:c.between(0,1)).all().all()\\n    assert all(Ftest[k].isin(['True','False']).all() for k in ['seller_seen_train','possible_repeat_earlier','exact_earlier'])\\n    raw=Ftest.to_csv(index=False).encode()\\n    payload={'private/predictions.csv':raw,'private/test_ids.csv':Fids,'protocol_scoring.py':Fcode}\\n    for key,code in Fsources.items():payload[key]=code.encode()\\n    weights={f.name:Fhash(f.read_bytes()) for f in sorted(Fcp.glob('*.pt'))}\\n    assert len(weights)==10\\n    manifest=dict(sha256={k:Fhash(v) for k,v in payload.items()},weights=weights,validation_errors=Fdiff,secondary=Fdetails,protocol=Fman,rows=len(Ftest),seeds=Fseeds,stamp=[(Fbase.parent/'train.csv').stat().st_size,(Fbase.parent/'train.csv').stat().st_mtime_ns])\\n    if Flock.exists():\\n        with zipfile.ZipFile(Flock) as z:assert json.loads(z.read('manifest.json'))==manifest\\n    else:\\n        tmp=Flock.with_suffix('.part')\\n        with zipfile.ZipFile(tmp,'w',compression=zipfile.ZIP_DEFLATED) as z:\\n            for k,v in payload.items():z.writestr(k,v)\\n            z.writestr('manifest.json',json.dumps(manifest,indent=2))\\n        with zipfile.ZipFile(tmp) as z:assert z.testzip() is None\\n        tmp.replace(Flock)\\n    return Fhash(Flock.read_bytes())\\nFcommit=Fseal_predictions()\\nprint('Locked 41747 predictions. SHA-256',Fcommit)\\n\", 'score316.py': \"# Execute once only after the archive has been checked.\\ndef Fscore_once():\\n    assert not Ffinal.exists() and Fhash(Flock.read_bytes())==Fcommit\\n    with zipfile.ZipFile(Flock) as z:\\n        manifest=json.loads(z.read('manifest.json'))\\n        for k,h in manifest['sha256'].items():assert Fhash(z.read(k))==h\\n        assert z.read('score316.py')==Fsources['score316.py'].encode()\\n        assert z.read('protocol_scoring.py')==Fcode\\n        data=pd.read_csv(z.open('private/predictions.csv'),dtype={'item_id':str,'user_id':str,'seller_seen_train':str,'exact_earlier':str,'possible_repeat_earlier':str},float_precision='round_trip')\\n        assert data.item_id.to_csv(index=False).encode()==Fids\\n    assert data.item_id.is_unique and len(data)==41747\\n    assert manifest['protocol']==Fman\\n    path=Fbase.parent/'train.csv'\\n    assert [path.stat().st_size,path.stat().st_mtime_ns]==manifest['stamp']\\n    started=Fout/'test_scoring_started.json'\\n    with started.open('x') as log:json.dump(dict(locked=Fcommit,started=datetime.datetime.now(datetime.timezone.utc).isoformat()),log)\\n    wanted=set(data.item_id)\\n    labels=pd.concat([c.loc[c.item_id.isin(wanted)] for c in pd.read_csv(path,usecols=['item_id','deal_probability'],dtype=str,chunksize=50000)]).set_index('item_id',verify_integrity=True)\\n    data['target']=labels.loc[data.item_id,'deal_probability'].to_numpy(dtype=float)\\n    results=score(data,[('no_clip','clip'),('fixed','context')])\\n    assert len(results)==8\\n    tmp=Ffinal.with_suffix('.part')\\n    with zipfile.ZipFile(tmp,'w',compression=zipfile.ZIP_DEFLATED) as z:\\n        z.writestr('results.csv',results.to_csv(index=False))\\n        z.writestr('manifest.json',json.dumps(dict(locked=Fcommit,pretest=manifest),indent=2))\\n        z.writestr('private/scored_predictions.csv',data.to_csv(index=False))\\n        z.writestr('protocol.txt',protocol)\\n        for k,v in Fsources.items():z.writestr(k,v)\\n    with zipfile.ZipFile(tmp) as z:assert z.testzip() is None\\n    tmp.replace(Ffinal)\\n    print('Verified',Ffinal)\\n    print(results.round(7).to_string(index=False))\\n    return results\\nFresults=Fscore_once()\\n\", 'freeze315.py': 'import json,hashlib,zipfile,io,datetime\\nimport numpy as np,pandas as pd\\nfrom pathlib import Path\\nprotocol=\"\"\"Avito 3.15 | Pre-test plan, 15 December 2026\\nScope: retrospective prediction of Avito deal_probability on the available image subset. No causal or live-deployment inference. Label maturity unverified.\\nUse the Phase 3.2 row order. Train March 15\u201324 (196984), validation March 25\u201326 (39435), holdout March 27\u2013April 7 (41747) in 2017. No validation refitting. Retain all readable matches in the primary analysis. Earlier audits inspected coverage and repeat flags, not holdout performance.\\nPrimary: paired RMSE(no_clip) minus RMSE(clip) on all holdout listings. Both use metadata, MiniLM, image_top_1 and five quality features. Only the second adds CLIP. This measures the incremental value of CLIP. Average predictions before scoring. Use the unchanged 3.3B MTP and MTPI MLPs (8 epochs, batch 1024, AdamW lr .001, dropout .25) with seeds 42,17,73,101,202. No clipping or thresholding. Reproduce validation per seed before scoring.\\nSecondary: fixed blend versus 3.8 context residual model, not the post-hoc 3.9 winner. Use 3.8 feature order, training-only scaling and categories. Fixed CLIP weight fitted on paired March 22\u201324 predictions from March 15\u201321 models. LightGBM residual, 120 trees, 8 leaves, minimum child 400, rate .04, seed 42. If secondary replication fails, report unavailable, no substitution.\\nReport MAE and R2 alongside RMSE. Pointwise 95% seller-cluster delta intervals conditional on fitted models. Only primary interval is confirmatory. Report gains and uncertainty regardless of sign. No minimum practical effect established. Sensitivity: exclude sellers seen in training and all flagged repeats together. Descriptive only: zero and positive targets. Near-duplicate detection approximate.\\nBefore test labels: lock ordered test IDs, predictions and code with SHA-256. Verify all row counts, identities, inputs, validation metrics and finite predictions. Score once. No test-informed tuning, model changes or subgroup selection.\"\"\"\\ndef digest(b): return hashlib.sha256(b).hexdigest()\\ndef score(data,models):\\n    assert data.item_id.is_unique and data.user_id.notna().all()\\n    assert data.target.between(0,1).all()\\n    assert all(data[k].isin([\\'True\\',\\'False\\']).all() for k in [\\'seller_seen_train\\',\\'possible_repeat_earlier\\',\\'exact_earlier\\'])\\n    rows=[]\\n    masks={\\'all\\':np.ones(len(data),bool),\\'joint\\':data[[\\'seller_seen_train\\',\\'possible_repeat_earlier\\',\\'exact_earlier\\']].eq(\\'False\\').all(axis=1),\\'zero\\':data.target.eq(0),\\'positive\\':data.target.gt(0)}\\n    for g,mask in masks.items():\\n        d=data.loc[mask]\\n        if len(d)<2:continue\\n        seller=pd.factorize(d.user_id)[0]\\n        y=d.target.to_numpy()\\n        def get(k):\\n            e=d[k].to_numpy()-y\\n            assert np.isfinite(e).all()\\n            r=np.sqrt(np.mean(e**2))\\n            assert r>0\\n            total=np.sum((y-y.mean())**2)\\n            return r,np.abs(e).mean(),1-np.sum(e**2)/total if total>0 else np.nan,np.bincount(seller,weights=(e**2-r*r)/(2*r*len(e)))\\n        for a,b in models:\\n            x,m,s,h=get(a)\\n            z,n,t,f=get(b)\\n            margin=1.96*np.linalg.norm(h-f)\\n            rows.append([g,len(d),a,b,x,z,x-z,x-z-margin,x-z+margin,m,n,s,t])\\n    return pd.DataFrame(rows,columns=\\'group n base model base_rmse rmse gain low high base_mae mae base_r2 r2\\'.split())\\ndef prepare(root,code):\\n    base=root/\\'ad-creative\\'\\n    out=base/\\'phase_3_15\\'\\n    out.mkdir(exist_ok=True)\\n    inputs=[base/\\'phase_3_2\\'/\\'Avito_Features_32_20261215_125513_238436Z.zip\\',base/\\'phase_3_7\\'/\\'Avito_37_20261215_141342_122556Z.zip\\',base/\\'phase_3_8\\'/\\'Avito_38_20261215_154000_639092Z.zip\\']\\n    def read(z,k):return pd.read_csv(z.open(k),dtype={\\'item_id\\':str},float_precision=\\'round_trip\\')\\n    with zipfile.ZipFile(inputs[0]) as z:\\n        idx=pd.read_csv(z.open(\\'private/index.csv\\'),dtype=str,keep_default_na=False)\\n        meta=json.loads(z.read(\\'metadata.json\\'))\\n    assert idx.item_id.is_unique and idx.item_id.ne(\\'\\').all()\\n    assert digest(idx.item_id.to_numpy(dtype=str).tobytes())==meta[\\'ids_sha256\\']\\n    assert idx.split.value_counts().to_dict()==dict(train=196984,validation=39435,test=41747)\\n    for k,lo,hi in [(\\'train\\',\\'2017-03-15\\',\\'2017-03-24\\'),(\\'validation\\',\\'2017-03-25\\',\\'2017-03-26\\'),(\\'test\\',\\'2017-03-27\\',\\'2017-04-07\\')]:\\n        assert idx.loc[idx.split==k,\\'activation_date\\'].between(lo,hi).all()\\n    test=idx.loc[idx.split==\\'test\\',\\'item_id\\'].to_csv(index=False).encode()\\n    val=idx.loc[idx.split==\\'validation\\',[\\'item_id\\',\\'seller_seen_train\\',\\'possible_repeat_earlier\\',\\'exact_earlier\\']].reset_index(drop=True)\\n    ids=set(val.item_id)\\n    sellers=pd.concat([c[c.item_id.isin(ids)] for c in pd.read_csv(root/\\'train.csv\\',usecols=[\\'item_id\\',\\'user_id\\'],chunksize=75000,dtype=str)])\\n    val=val.merge(sellers,on=\\'item_id\\',how=\\'left\\',validate=\\'one_to_one\\')\\n    refs=[]\\n    with zipfile.ZipFile(inputs[1]) as z:\\n        for seed in [42,17,73,101,202]:\\n            a=read(z,f\\'private/seed_{seed}.csv\\')\\n            assert np.array_equal(a.item_id,val.item_id)\\n            if refs:assert np.array_equal(val.target,a.target)\\n            else:val[\\'target\\']=a.target\\n            refs.append(a[[\\'no_CLIP\\',\\'always\\']].to_numpy())\\n    val[[\\'no_clip\\',\\'clip\\']]=np.mean(refs,axis=0)\\n    with zipfile.ZipFile(inputs[2]) as z:\\n        a=read(z,\\'private/validation.csv\\')\\n        assert np.array_equal(a.item_id,val.item_id) and np.allclose(val.target,a.target,rtol=0,atol=1e-12)\\n        assert np.allclose(val[[\\'no_clip\\',\\'clip\\']],a[[\\'no_clip\\',\\'clip\\']],rtol=0,atol=1e-9)\\n        val[[\\'fixed\\',\\'context\\']]=a[[\\'fixed\\',\\'context\\']]\\n    result=score(val,[(\\'no_clip\\',\\'clip\\'),(\\'fixed\\',\\'context\\')])\\n    assert np.allclose(result.iloc[:2][[\\'base_rmse\\',\\'rmse\\']],[[.232973,.229700],[.2294215,.228860]],rtol=0,atol=1e-6)\\n    manifest=dict(plan=digest(protocol.encode()),source=digest(code.encode()),test_ids=digest(test),inputs=[p.name for p in inputs],test_scored=False)\\n    name=datetime.datetime.now(datetime.timezone.utc).strftime(\\'Avito_315_%Y%m%d_%H%M%S_%fZ.zip\\')\\n    tmp=out/(name+\\'.part\\')\\n    with zipfile.ZipFile(tmp,\\'w\\',compression=zipfile.ZIP_DEFLATED) as z:\\n        for k,v in [(\\'protocol.txt\\',protocol),(\\'manifest.json\\',json.dumps(manifest,indent=2)),(\\'private/test_ids.csv\\',test),(\\'validation.csv\\',result.to_csv(index=False)),(\\'scoring.py\\',code)]:z.writestr(k,v)\\n    with zipfile.ZipFile(tmp) as z:assert z.testzip() is None\\n    tmp.replace(out/name)\\n    print(result.iloc[:2].round(7).to_string(index=False))\\n    print(\\'Verified\\',name,manifest[\\'plan\\'])\\n'}"
+    },
+    {
+      "code_index": 31,
+      "sha256": "ff545af3bc819cd50b8fef5c66b92b9b530373214178a45103bb506883a76a33",
+      "normalized_sha256": "21919b97949ddd7f3744cac7fa05b51facb8bc746f60fb4407d08bf274d661d6",
+      "length": 2120,
+      "first_line": "# Execute once only after the archive has been checked."
+    },
+    {
+      "code_index": 32,
+      "sha256": "874b9bfe005a8ca6521ded56545ac9ca749169662b5b10b5f17d5cd2928b26dc",
+      "normalized_sha256": "874b9bfe005a8ca6521ded56545ac9ca749169662b5b10b5f17d5cd2928b26dc",
+      "length": 284,
+      "first_line": "from pathlib import Path as RPath"
+    },
+    {
+      "code_index": 33,
+      "sha256": "30ef9062b01c1de2ee744e703bbfe8f05faaf1061345ce8486e39a688b3eb33b",
+      "normalized_sha256": "30ef9062b01c1de2ee744e703bbfe8f05faaf1061345ce8486e39a688b3eb33b",
+      "length": 4165,
+      "first_line": "# 3.17 Exploratory rolling-origin robustness. Development rows only."
+    },
+    {
+      "code_index": 34,
+      "sha256": "a111a652eef6cfb4b9a1440f0efbcf76fa2c05c676463ed97621872a5dd9c4ca",
+      "normalized_sha256": "a111a652eef6cfb4b9a1440f0efbcf76fa2c05c676463ed97621872a5dd9c4ca",
+      "length": 2774,
+      "first_line": "# 3.17 Post-hoc CLIP-only swaps. Original weights, no retuning."
+    }
+  ]
+}

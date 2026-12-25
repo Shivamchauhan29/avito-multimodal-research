@@ -1,0 +1,39 @@
+{
+  "audit": "Avito_Audit_31_20261215_114650_306870Z.zip",
+  "key": "df41cc5ea93221f1",
+  "ids_sha256": "00edb09c5df80bbf27a23ef6d962e9bd806232d9d32330bc8dbdd6a6dd659683",
+  "models": {
+    "image": "openai/clip-vit-base-patch32",
+    "text": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2"
+  },
+  "version": 1,
+  "chunk": 4096,
+  "quality": [
+    "log_width",
+    "log_height",
+    "brightness",
+    "contrast",
+    "edge"
+  ],
+  "max_tokens": 128,
+  "input": "stripped title + space + stripped description",
+  "text_pooling": "attention masked mean",
+  "normalized": true,
+  "versions": {
+    "torch": "2.14.1+cu130",
+    "transformers": "5.24.1",
+    "Pillow": "13.0.0",
+    "numpy": "2.4.6",
+    "tokenizers": "0.23.3"
+  },
+  "revisions": {
+    "image": "3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268",
+    "text": "e8f8c211226b894fcb81acc59f3b34ba3efd5f42"
+  },
+  "rows": 278166,
+  "splits": {
+    "train": 196984,
+    "test": 41747,
+    "validation": 39435
+  }
+}

@@ -1,0 +1,1 @@
+Validation only. Joint excludes sellers seen in training and flagged repeated images. Pointwise paired seller-cluster delta intervals conditional on fitted ensemble. AUC controls rank CLIP wins using only the difference or ordering of predictions.

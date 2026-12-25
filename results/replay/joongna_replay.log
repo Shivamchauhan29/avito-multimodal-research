@@ -1,0 +1,18 @@
+ok     False  True 
+label              
+미판매       68     38
+판매        16     38
+usable, sellers, sold 76 70 38
+       sample    group  n  clusters  base_brier  clip_brier      gain     low95   high95  base_auc  clip_auc
+Joongna_pilot      all 76        70    0.276202    0.275523  0.000679 -0.005499 0.006858  0.532548  0.537396
+Joongna_pilot     zero 38        35    0.266062    0.269263 -0.003201 -0.013293 0.006890       NaN       NaN
+Joongna_pilot positive 38        37    0.286343    0.281782  0.004561 -0.002497 0.011617       NaN       NaN
+Joongna_pilot    fold0 15        14    0.260576    0.263600 -0.003025 -0.018087 0.012038  0.500000  0.500000
+Joongna_pilot    fold1 15        15    0.204562    0.198743  0.005819 -0.005687 0.017324  0.732143  0.732143
+Joongna_pilot    fold2 15        15    0.271013    0.272392 -0.001379 -0.018288 0.015529  0.607143  0.607143
+Joongna_pilot    fold3 16        11    0.242194    0.247932 -0.005738 -0.017836 0.006360  0.625000  0.609375
+Joongna_pilot    fold4 15        15    0.404933    0.396784  0.008148 -0.002048 0.018345  0.321429  0.321429
+      matched     wrong     right   penalty
+min      48.0  0.252430  0.245788  0.001974
+mean     51.0  0.261117  0.255507  0.005610
+max      52.0  0.275190  0.268475  0.009028

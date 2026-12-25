@@ -1,0 +1,251 @@
+{
+  "source_members": [
+    {
+      "file": "phase_3_1/Avito_Audit_31_20261215_114650_306870Z/summary.json",
+      "sha256": "6c452edb03e6c52dd987254346fac3ce6cf65c2e26f4804d6e3a23633d794493"
+    },
+    {
+      "file": "phase_3_1/Avito_Audit_31_20261215_114650_306870Z/categories.csv",
+      "sha256": "48a52c8d22e908b926de08497c5485327a6f881eb28fdd1411e69d0fde4b1e5e"
+    },
+    {
+      "file": "phase_3_10/Avito_Price_20261215_155300_183157Z/results.csv",
+      "sha256": "9fa4a606e13d92fffbb8f213ff8e7c009a85c3d0f8ec6250b480d35800df9ebb"
+    },
+    {
+      "file": "phase_3_10/Avito_Price_20261215_155300_183157Z/category_thresholds.csv",
+      "sha256": "a75d76197a0de248e2097af2eb3092b0df75e8e623bc331ecc47a34a8a1e9a4c"
+    },
+    {
+      "file": "phase_3_10/Avito_Price_20261215_155300_183157Z/config.json",
+      "sha256": "b0c8c4b31d8d3df39d32676a19be6f85f66365d347499d1dda534567f2881b3c"
+    },
+    {
+      "file": "phase_3_11/Avito_311_20261215_155829_254453Z/results.csv",
+      "sha256": "5d36d237ee11d6ea1128ed22857ff1f49c6df5648b3543e8bb865000daff78a8"
+    },
+    {
+      "file": "phase_3_11/Avito_311_20261215_155829_254453Z/category_counts.csv",
+      "sha256": "6cbac54f441a53c46911b50cb1874c86a2c0540a16689ae6ec73ef68826f64f6"
+    },
+    {
+      "file": "phase_3_11/Avito_311_20261215_155829_254453Z/thresholds.csv",
+      "sha256": "97baeda889b552a849329c2fa9e9cd7822ffc273ce7f7b13f7b9e41e4bf4610a"
+    },
+    {
+      "file": "phase_3_11/Avito_311_20261215_155829_254453Z/config.json",
+      "sha256": "feeb8f281d7679b925f883d58333219c21fc6d2b170bb767409061e6414892af"
+    },
+    {
+      "file": "phase_3_12/Reviewer_checks_20261215_160748_768804Z/joint_filter.csv",
+      "sha256": "f8fa7fe582e9cf5a149a608ada30cd1ff0ee5561a458f066d68bd6f155a2e87e"
+    },
+    {
+      "file": "phase_3_12/Reviewer_checks_20261215_160748_768804Z/auc_controls.csv",
+      "sha256": "9e4e6a240e70a6fc65841d199b8a507b57627521d3aa1a242007ddd804c81d82"
+    },
+    {
+      "file": "phase_3_12/Reviewer_checks_20261215_160748_768804Z/notes.txt",
+      "sha256": "ce1ff5ea458129a68488ca69d5a8efb7a6304bf108913219af89c38cae15837c"
+    },
+    {
+      "file": "phase_3_13/Avito_313_20261215_161355_170633Z/errors.csv",
+      "sha256": "48be0f6650c56d1074b5d1fa92426aad9e5b6742cbf1e6d2580e2154e58cb38a"
+    },
+    {
+      "file": "phase_3_13/Avito_313_20261215_161355_170633Z/rank.csv",
+      "sha256": "76d8f41343840f5bc921570e7339f42d030f2d08c2f4ee6607fae1378fb8b6ea"
+    },
+    {
+      "file": "phase_3_13/Avito_313_20261215_161355_170633Z/controls.csv",
+      "sha256": "d4942e3cef28d0d2f5fbd8eae074dd23767c383e71226e29a33fb3a9df3964f1"
+    },
+    {
+      "file": "phase_3_13/Avito_313_20261215_161355_170633Z/notes.txt",
+      "sha256": "293a2bd586cf48887532620e950fa084d6f56a9d6ca50724a704abc5ca389266"
+    },
+    {
+      "file": "phase_3_14/Avito_314_20261215_162507_576827Z/metrics.csv",
+      "sha256": "1109aa838b4720c4196217e17a7fe887b410fa24b9097a78be2c1450363b1fc6"
+    },
+    {
+      "file": "phase_3_14/Avito_314_20261215_162507_576827Z/config.json",
+      "sha256": "369e6dd6f4aa19ed13807ece0260ed5fbac0450073e23c1bae726f350ded5c9e"
+    },
+    {
+      "file": "phase_3_15/Avito_315_20261215_164412_221918Z/protocol.txt",
+      "sha256": "a6cad3ded82938dde84a9fcbb02d8cb8989c1382934e57f6062c3b8f52bbeb2d"
+    },
+    {
+      "file": "phase_3_15/Avito_315_20261215_164412_221918Z/manifest.json",
+      "sha256": "c4ebeb475d33675c8756e6c9c7a1074d1a9bfa323ae5d307c311cad2a6fb6318"
+    },
+    {
+      "file": "phase_3_15/Avito_315_20261215_164412_221918Z/validation.csv",
+      "sha256": "ff57bd33f0552329843ef41ca37acc856c956ac1f1b33b4de50e4a5c9cba5464"
+    },
+    {
+      "file": "phase_3_15/Avito_315_20261215_164412_221918Z/scoring.py",
+      "sha256": "6886cecefc0b9e1aee4f16970d475d0583a6b255eee3a021f6e9ee5f12412531"
+    },
+    {
+      "file": "phase_3_16/Avito_316_locked/protocol_scoring.py",
+      "sha256": "6886cecefc0b9e1aee4f16970d475d0583a6b255eee3a021f6e9ee5f12412531"
+    },
+    {
+      "file": "phase_3_16/Avito_316_locked/prep316.py",
+      "sha256": "a2eb199f7b9872d41a800e7e762255a94c15f59fc7b75e565545dfaac7986cfd"
+    },
+    {
+      "file": "phase_3_16/Avito_316_locked/stage316a.py",
+      "sha256": "fb941ae903384820792863cb3b15daf64887160cdabc34797bf89cb212a48b74"
+    },
+    {
+      "file": "phase_3_16/Avito_316_locked/features316.py",
+      "sha256": "2293dcf8588da0438ed81e4e4233d27c18e8d860d3cdfe87014263822a3c8db9"
+    },
+    {
+      "file": "phase_3_16/Avito_316_locked/stack316.py",
+      "sha256": "0d37a2a1a5649be42f287b3636953ddf350c0b5077fb0c3d5883900108ab9cc0"
+    },
+    {
+      "file": "phase_3_16/Avito_316_locked/lock316.py",
+      "sha256": "071cfa6086b828883bdba982e5119ee75d0f1d3b5f558a2387114591680c53b3"
+    },
+    {
+      "file": "phase_3_16/Avito_316_locked/score316.py",
+      "sha256": "ff545af3bc819cd50b8fef5c66b92b9b530373214178a45103bb506883a76a33"
+    },
+    {
+      "file": "phase_3_16/Avito_316_locked/freeze315.py",
+      "sha256": "6886cecefc0b9e1aee4f16970d475d0583a6b255eee3a021f6e9ee5f12412531"
+    },
+    {
+      "file": "phase_3_16/Avito_316_locked/manifest.json",
+      "sha256": "91bb7bf880cc11783b906baeb02a0a26460c11c207fa2e83da5a01844060b102"
+    },
+    {
+      "file": "phase_3_16/Avito_Final_316/results.csv",
+      "sha256": "07932c469ac198f92ef1d59508a0f54f8310aa8db3f160d54e78221a656289e3"
+    },
+    {
+      "file": "phase_3_16/Avito_Final_316/manifest.json",
+      "sha256": "05b71a287a2bc09906532b2c7bb82895bf1af6ae89f98fb6a66663f8c09bbbc9"
+    },
+    {
+      "file": "phase_3_16/Avito_Final_316/protocol.txt",
+      "sha256": "a6cad3ded82938dde84a9fcbb02d8cb8989c1382934e57f6062c3b8f52bbeb2d"
+    },
+    {
+      "file": "phase_3_16/Avito_Final_316/prep316.py",
+      "sha256": "a2eb199f7b9872d41a800e7e762255a94c15f59fc7b75e565545dfaac7986cfd"
+    },
+    {
+      "file": "phase_3_16/Avito_Final_316/stage316a.py",
+      "sha256": "fb941ae903384820792863cb3b15daf64887160cdabc34797bf89cb212a48b74"
+    },
+    {
+      "file": "phase_3_16/Avito_Final_316/features316.py",
+      "sha256": "2293dcf8588da0438ed81e4e4233d27c18e8d860d3cdfe87014263822a3c8db9"
+    },
+    {
+      "file": "phase_3_16/Avito_Final_316/stack316.py",
+      "sha256": "0d37a2a1a5649be42f287b3636953ddf350c0b5077fb0c3d5883900108ab9cc0"
+    },
+    {
+      "file": "phase_3_16/Avito_Final_316/lock316.py",
+      "sha256": "071cfa6086b828883bdba982e5119ee75d0f1d3b5f558a2387114591680c53b3"
+    },
+    {
+      "file": "phase_3_16/Avito_Final_316/score316.py",
+      "sha256": "ff545af3bc819cd50b8fef5c66b92b9b530373214178a45103bb506883a76a33"
+    },
+    {
+      "file": "phase_3_16/Avito_Final_316/freeze315.py",
+      "sha256": "6886cecefc0b9e1aee4f16970d475d0583a6b255eee3a021f6e9ee5f12412531"
+    },
+    {
+      "file": "phase_3_2/Avito_Features_32_20261215_125513_238436Z/metadata.json",
+      "sha256": "b1f2a2bac421227859a88b8fd4fb2f821f605c8d2fbc8e818773584b4bc7ba44"
+    },
+    {
+      "file": "phase_3_3A/Avito_Baselines_33A_20261215_132027_399548Z/config.json",
+      "sha256": "290d6012cad32b781ba5be1640e810204b2884f3ed34469514c57dd9d9145663"
+    },
+    {
+      "file": "phase_3_3A/Avito_Baselines_33A_20261215_132027_399548Z/validation.csv",
+      "sha256": "5e5bf27b06f011a17da79cb837704c48cfc6ba35060fce5de458d1e86f7e817a"
+    },
+    {
+      "file": "phase_3_3A/Avito_Baselines_33A_20261215_132027_399548Z/clip_comparison.csv",
+      "sha256": "5aaea1b9befc369e4a900c4cfa773ed6df11dc13c63c624d1d05a3ccd6444b4c"
+    },
+    {
+      "file": "phase_3_3B/Avito_33B_20261215_133623_189783Z/config.json",
+      "sha256": "ff57a13de7200535c9f2fd1216020d79e3821cc2c0928944fc98f6aae876b642"
+    },
+    {
+      "file": "phase_3_3B/Avito_33B_20261215_133623_189783Z/validation.csv",
+      "sha256": "750d22ba4aa3fcf7c52b32dc2f78fde920cca0f91970eff4a8fcd140aedae4c1"
+    },
+    {
+      "file": "phase_3_3B/Avito_33B_20261215_133623_189783Z/paired_comparisons.csv",
+      "sha256": "61f490695777a0f053dcd15870854bd830391f10758d429d54e7d7eb44f5aaf0"
+    },
+    {
+      "file": "phase_3_5/Avito_35_20261215_134759_727526Z/groups.csv",
+      "sha256": "b6d4a9a559cbf5388ed15252adf5a3c363fbafc9ee2d90823781c26c2c5e8aa4"
+    },
+    {
+      "file": "phase_3_5/Avito_35_20261215_134759_727526Z/contrasts.csv",
+      "sha256": "77b250cbc8d6a1308066ed842b13d1d9d13633bc2ebe8ce895dc1ba07dd18d7e"
+    },
+    {
+      "file": "phase_3_5/Avito_35_20261215_134759_727526Z/swaps.csv",
+      "sha256": "9fdac2668ba56a97dae9d1982f997bf1fe679c35a54289f7298b2a3fa9c25973"
+    },
+    {
+      "file": "phase_3_5/Avito_35_20261215_134759_727526Z/config.json",
+      "sha256": "9a64075b35e4a786a89744ae0d8dc39ded7fd07ac09d4217ca1e1ad54c50cc7f"
+    },
+    {
+      "file": "phase_3_6/Avito_36_20261215_135510_312847Z/validation.csv",
+      "sha256": "8ddb08cbc5ccfa4240675a0adce57cc458d5d930f371c4999da7ec8cd0b8c965"
+    },
+    {
+      "file": "phase_3_6/Avito_36_20261215_135510_312847Z/config.json",
+      "sha256": "29e802d34a8aa39d1f22b43ea541eec1e5cf6b5681ee578036043e049ac1fafb"
+    },
+    {
+      "file": "phase_3_7/Avito_37_20261215_141342_122556Z/summary.json",
+      "sha256": "f1741a9d4f857eb2f341bbea210f814fe7f6b6ba775d6ab584f665dbe9d0a826"
+    },
+    {
+      "file": "phase_3_7/Avito_37_20261215_141342_122556Z/scores.csv",
+      "sha256": "485ee814ec249868aac50f959069306aadc264673ecb73752e6442f4d0070ea0"
+    },
+    {
+      "file": "phase_3_8/Avito_38_20261215_154000_639092Z/metrics.csv",
+      "sha256": "b512e943f9e155cd3a115bb350f343ea4c21d077f30a5118970a65f0f1ce85e6"
+    },
+    {
+      "file": "phase_3_8/Avito_38_20261215_154000_639092Z/config.json",
+      "sha256": "76640746c8b768595819d8155138df5e2064167121f68ab8eb1b6757f613f96f"
+    },
+    {
+      "file": "phase_3_9/Avito_39_20261215_154254_351169Z/scores.csv",
+      "sha256": "4d8678ccbb94910eb547679bfae409f444c7b746ee41ed0d2118ce8f24c31dfa"
+    },
+    {
+      "file": "phase_3_9/Avito_39_20261215_154254_351169Z/contributions.csv",
+      "sha256": "06a7a23129c8cb1878aaa09aaa7d8d7b2e4875cc29dc00e5dd1f10f0d9aa8600"
+    },
+    {
+      "file": "phase_3_9/Avito_39_20261215_154254_351169Z/config.json",
+      "sha256": "87dcebd93d2e7adadf476c5e142c466450f0dc8d2f6bff63f8beb7fb5f1284ad"
+    }
+  ],
+  "skipped": [],
+  "lock_checksums_verified": true,
+  "note": "Temporal aggregate computed from archived predictions; no training or rescoring of holdout."
+}

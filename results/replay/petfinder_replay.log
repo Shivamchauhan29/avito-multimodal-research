@@ -1,0 +1,27 @@
+unique photos, rescuers, adopted 14578 5383 10616
+   sample    group     n  clusters  base_brier  clip_brier     gain    low95   high95  base_auc  clip_auc
+PetFinder      all 14578      5383    0.179047    0.166902 0.012145 0.009890 0.014399  0.697214  0.749692
+PetFinder     zero  3962      2396    0.429959    0.393692 0.036267 0.030396 0.042138       NaN       NaN
+PetFinder positive 10616      3601    0.085404    0.082262 0.003142 0.000351 0.005932       NaN       NaN
+PetFinder    fold0  2917      1091    0.185789    0.173697 0.012092 0.005766 0.018418  0.674002  0.725442
+PetFinder    fold1  2915      1092    0.179614    0.166433 0.013181 0.008058 0.018304  0.689028  0.747614
+PetFinder    fold2  2916      1085    0.179180    0.168089 0.011092 0.006751 0.015432  0.698480  0.746000
+PetFinder    fold3  2914      1031    0.177391    0.162316 0.015076 0.010681 0.019470  0.711329  0.771324
+PetFinder    fold4  2916      1084    0.173258    0.163973 0.009285 0.004732 0.013837  0.715990  0.759264
+      matched     wrong     right   penalty
+min   12852.0  0.199440  0.169550  0.028916
+mean  12900.0  0.201143  0.170067  0.031076
+max   12948.0  0.202956  0.170525  0.032463
+                  sample    group     n  clusters  base_brier  clip_brier     gain    low95   high95  base_auc  clip_auc
+PetFinder_no_shared_text      all 14236      5323    0.180648    0.168553 0.012095 0.009858 0.014332  0.698620  0.749865
+PetFinder_no_shared_text     zero  3938      2388    0.424023    0.387961 0.036063 0.029941 0.042184       NaN       NaN
+PetFinder_no_shared_text positive 10298      3543    0.087581    0.084651 0.002930 0.000345 0.005514       NaN       NaN
+PetFinder_no_shared_text    fold0  2848      1074    0.186823    0.170565 0.016257 0.010709 0.021805  0.670152  0.738479
+PetFinder_no_shared_text    fold1  2847      1049    0.177231    0.166917 0.010314 0.006049 0.014578  0.714614  0.759986
+PetFinder_no_shared_text    fold2  2847      1072    0.176966    0.165761 0.011205 0.007033 0.015377  0.716703  0.762478
+PetFinder_no_shared_text    fold3  2847      1082    0.183038    0.169549 0.013489 0.007864 0.019114  0.682831  0.741799
+PetFinder_no_shared_text    fold4  2847      1046    0.179183    0.169975 0.009208 0.004632 0.013785  0.708079  0.746265
+      matched     wrong     right   penalty
+min   12586.0  0.201828  0.171127  0.029956
+mean  12617.6  0.203140  0.171571  0.031570
+max   12638.0  0.204303  0.172101  0.032612

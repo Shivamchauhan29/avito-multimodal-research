@@ -1,0 +1,11 @@
+{
+  "plan": "a6cad3ded82938dde84a9fcbb02d8cb8989c1382934e57f6062c3b8f52bbeb2d",
+  "source": "6886cecefc0b9e1aee4f16970d475d0583a6b255eee3a021f6e9ee5f12412531",
+  "test_ids": "6590ddda89efcf6e968e575e594bce5006b262897f058a65312b81570443bb78",
+  "inputs": [
+    "Avito_Features_32_20261215_125513_238436Z.zip",
+    "Avito_37_20261215_141342_122556Z.zip",
+    "Avito_38_20261215_154000_639092Z.zip"
+  ],
+  "test_scored": false
+}

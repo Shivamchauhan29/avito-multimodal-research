@@ -1,0 +1,21 @@
+{
+  "scope": "recovered local photo cache; historical individual-photo checksum manifest unavailable",
+  "photo_cache_count": 76,
+  "ordered_photo_content_hash_sha256": "599fb9bc5adb285019098f4f4dd5b9a1c24eb9dc61de8e1302ab41299c30af8c",
+  "source_sha256": {
+    "korea_pilot.py": "c53f53702276f6eff69dda5a682e1a139fb3b0f693dde3b58c88cd8ab0ef08f0",
+    "evaluate.py": "3cccd3c6f79f22ae1300fa8318cdd896cf8245525ccb3185a829563514e8f926",
+    "korean.py": "73e2574d88e8710d59fc5d9796dd67f208204ea1eb7ec77155c7fa758cceacd1"
+  },
+  "versions": {
+    "numpy": "2.3.5",
+    "onnxruntime": "1.32.0",
+    "pandas": "2.2.3",
+    "pillow": "13.0.0",
+    "pyarrow": "25.0.1",
+    "scikit-learn": "1.8.0",
+    "scipy": "1.17.0",
+    "threadpoolctl": "3.6.0",
+    "tokenizers": "0.22.2"
+  }
+}

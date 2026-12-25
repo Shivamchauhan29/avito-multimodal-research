@@ -1,0 +1,4 @@
+text.csv: OK
+text.onnx: OK
+tokenizer.json: OK
+clip.onnx: OK

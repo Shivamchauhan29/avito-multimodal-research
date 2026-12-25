@@ -1,0 +1,100 @@
+{
+  "scope": "fresh refits using frozen cached embeddings; validation only, no holdout score",
+  "versions": [
+    "2.14.1+cpu",
+    "4.6.0"
+  ],
+  "seed_results": [
+    {
+      "seed": 42,
+      "arm": "MTP",
+      "max_abs_difference": 0.0,
+      "rmse": 0.23545054267175994,
+      "reference_rmse": 0.23545054267175994,
+      "passed": true,
+      "seconds": 55.01
+    },
+    {
+      "seed": 42,
+      "arm": "MTPI",
+      "max_abs_difference": 0.0,
+      "rmse": 0.23228559794364806,
+      "reference_rmse": 0.23228559794364806,
+      "passed": true,
+      "seconds": 51.83
+    },
+    {
+      "seed": 17,
+      "arm": "MTP",
+      "max_abs_difference": 0.0,
+      "rmse": 0.23475195958268813,
+      "reference_rmse": 0.23475195958268813,
+      "passed": true,
+      "seconds": 47.65
+    },
+    {
+      "seed": 17,
+      "arm": "MTPI",
+      "max_abs_difference": 0.0,
+      "rmse": 0.2324052278964652,
+      "reference_rmse": 0.2324052278964652,
+      "passed": true,
+      "seconds": 48.24
+    },
+    {
+      "seed": 73,
+      "arm": "MTP",
+      "max_abs_difference": 0.0,
+      "rmse": 0.2352893943338983,
+      "reference_rmse": 0.2352893943338983,
+      "passed": true,
+      "seconds": 51.0
+    },
+    {
+      "seed": 73,
+      "arm": "MTPI",
+      "max_abs_difference": 0.0,
+      "rmse": 0.23201831152321603,
+      "reference_rmse": 0.23201831152321603,
+      "passed": true,
+      "seconds": 48.41
+    },
+    {
+      "seed": 101,
+      "arm": "MTP",
+      "max_abs_difference": 0.0,
+      "rmse": 0.2354687125908911,
+      "reference_rmse": 0.2354687125908911,
+      "passed": true,
+      "seconds": 50.94
+    },
+    {
+      "seed": 101,
+      "arm": "MTPI",
+      "max_abs_difference": 0.0,
+      "rmse": 0.23298545470001855,
+      "reference_rmse": 0.23298545470001855,
+      "passed": true,
+      "seconds": 51.52
+    },
+    {
+      "seed": 202,
+      "arm": "MTP",
+      "max_abs_difference": 0.0,
+      "rmse": 0.23484452247083992,
+      "reference_rmse": 0.23484452247083992,
+      "passed": true,
+      "seconds": 47.35
+    },
+    {
+      "seed": 202,
+      "arm": "MTPI",
+      "max_abs_difference": 0.0,
+      "rmse": 0.23283192336624634,
+      "reference_rmse": 0.23283192336624634,
+      "passed": true,
+      "seconds": 47.57
+    }
+  ],
+  "status": "passed"
+}

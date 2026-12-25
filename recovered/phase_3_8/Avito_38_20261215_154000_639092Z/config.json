@@ -1,0 +1,69 @@
+{
+  "config": {
+    "weight": 0.6925683906041031,
+    "coef": [
+      0.29305859645516014,
+      0.7010026979459884
+    ],
+    "intercept": 0.004274067761282002,
+    "params": {
+      "n_estimators": 120,
+      "num_leaves": 8,
+      "min_child_samples": 400,
+      "learning_rate": 0.04,
+      "random_state": 42,
+      "n_jobs": 2,
+      "verbosity": -1
+    }
+  },
+  "base": {
+    "source": "Avito_Features_32_20261215_125513_238436Z.zip",
+    "versions": [
+      "2.14.1+cpu",
+      "4.6.0"
+    ],
+    "version": 1,
+    "seed": 42,
+    "epochs": 8,
+    "batch": 1024,
+    "lr": 0.001,
+    "dropout": 0.25,
+    "LGBM": {
+      "n_estimators": 500,
+      "learning_rate": 0.05,
+      "num_leaves": 31,
+      "min_child_samples": 50,
+      "n_jobs": 2,
+      "random_state": 42,
+      "verbosity": -1
+    },
+    "train": 196984,
+    "validation": 39435,
+    "cats": [
+      "region",
+      "city",
+      "parent_category_name",
+      "category_name",
+      "param_1",
+      "param_2",
+      "param_3",
+      "user_type"
+    ],
+    "features": "M=train categories, log price and sequence with flags; T=MiniLM; I=CLIP; P=top image category and five quality features",
+    "bootstrap": "paired seller clusters, fixed predictions, percentile 95%",
+    "replicates": 2000,
+    "sellers": 32209
+  },
+  "seeds": [
+    42,
+    17,
+    73,
+    101,
+    202
+  ],
+  "gap_threshold": 0.0877957373857498,
+  "interval": "pointwise exploratory 95% seller-cluster delta method, fixed ensemble",
+  "split": "train gate Mar 22-24, validation Mar 25-26",
+  "short_max": 6,
+  "long_above": 28
+}
